@@ -8,7 +8,7 @@
 
 ### Sobre Mí
 
-Soy **Programadora Web para el rubro de e-commerce ** con conocimientos en Ingeniería de Sistemas**. Mi perfil combina el diseño e implementación ágil de soluciones frontend con una sólida base analítica y de ingeniería para la optimización de procesos. 
+Soy **Programadora Web para el rubro de e-commerce ** con conocimientos en **Ingeniería de Sistemas**. Mi perfil combina el diseño e implementación ágil de soluciones frontend con una sólida base analítica y de ingeniería para la optimización de procesos. 
 
 Me especializo en construir experiencias web de alto impacto, modulares y reutilizables, automatizando flujos de trabajo e integrando componentes interactivos complejos bajo metodologías de desarrollo seguro y arquitectura de sistemas robustas.
 
